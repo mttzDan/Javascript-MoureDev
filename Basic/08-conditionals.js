@@ -36,6 +36,9 @@ if (age == 37) {
 const message = age == 37 ? "La edad es 37" : "La edad no es 37"
 console.log(message)
 
+const isRaining = false
+isRaining ? console.log("Está lloviendo") : console.log("No está lloviendo")
+
 // switch
 
 let day = 3
